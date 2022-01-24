@@ -16,14 +16,24 @@
 # Preparation
 
 ## 1. NodeJS
-1. download NodeJS and install
+1. download NodeJS and install  
 https://nodejs.org/en/download/
 
-2. Create a project folder in your choice
-`mkdir c:\myproject`  
+2. Create a project folder in your choice<br/>
+`mkdir c:\myproject`<br/>
 `cd c:\myproject\`
 
-2. Install necessary node library using npm
+2. Install necessary node packages using npm in global repository  
 `npm install -g http-server express-generator npx`
 
-3. Generate Express skeleton files/folders using ejs
+3. Generate Express skeleton files/folders using ejs  
+`npx express --view=ejs angeljs`
+
+4. Install default packages that are necessary to run NodeJS web server
+cd angeljs && npm install
+
+5. Installing necessary packages for this projects
+npm install socket.io rethinkdb --save
+
+
+
