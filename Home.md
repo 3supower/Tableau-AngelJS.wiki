@@ -1,5 +1,7 @@
 # Welcome to the Tableau AngelJS wiki!
 
+***
+
 # Technologies:
 * [NodeJS](https://nodejs.org/en/) 
 * npm
@@ -18,10 +20,10 @@
 https://nodejs.org/en/download/
 
 2. Create a project folder in your choice
-mkdir c:\myproject
-cd c:\myproject\
+`mkdir c:\myproject`
+`cd c:\myproject\`
 
 2. Install necessary node library using npm
-npm install -g http-server express-generator npx
+`npm install -g http-server express-generator npx`
 
 3. Generate Express skeleton files/folders using ejs
