@@ -29,11 +29,11 @@ https://nodejs.org/en/download/
 3. Generate Express skeleton files/folders using ejs  
 `npx express --view=ejs angeljs`
 
-4. Install default packages that are necessary to run NodeJS web server
-cd angeljs && npm install
+4. Install default packages that are necessary to run NodeJS web server  
+`cd angeljs && npm install`
 
-5. Installing necessary packages for this projects
-npm install socket.io rethinkdb --save
+5. Installing necessary packages for this projects  
+`npm install socket.io rethinkdb --save`
 
 
 
