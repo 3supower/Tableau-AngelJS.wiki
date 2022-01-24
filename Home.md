@@ -20,7 +20,7 @@
 https://nodejs.org/en/download/
 
 2. Create a project folder in your choice
-`mkdir c:\myproject`
+`mkdir c:\myproject`  
 `cd c:\myproject\`
 
 2. Install necessary node library using npm
