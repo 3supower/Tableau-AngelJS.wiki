@@ -20,10 +20,10 @@
 https://git-scm.com/downloads
 
 2. Create a local project folder (this will be your working directory)
-mkdir c:\myproject
+`mkdir c:\myproject`
 
 3. Download the source files and folders from the github
-git clone https://github.com/3supower/Tableau-AngelJS.git
+`git clone https://github.com/3supower/Tableau-AngelJS.git`
 
 ## 1. NodeJS
 1. download NodeJS and install  
